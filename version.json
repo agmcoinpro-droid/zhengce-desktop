@@ -1,9 +1,9 @@
 {
-  "version": "5.8.6",
-  "download_url": "https://github.com/agmcoinpro-droid/zhengce-desktop/releases/download/v5.8.6/update.zip",
+  "version": "5.8.7",
+  "download_url": "https://github.com/agmcoinpro-droid/zhengce-desktop/releases/download/v5.8.7/update.zip",
   "force_update": false,
   "min_version": "0.0.0",
-  "sha256": "801cda3323fe9ead611c60bd3853f1eaf47b5975758f3cd9d51527b3124423e9",
-  "changelog": "止盈停手三项（每日/每周止盈%、收益笔数）+ 首页交易记录复盘（近2日成交详情+CSV导出+每日归档）",
+  "sha256": "a10ac7aee868ce2d09c1388845ab508219e236fb996664d0989cfc96ceb3e367",
+  "changelog": "授权加固：机器码改用MachineGuid（换硬件不漂移、同款电脑不撞码），授权文件与时间哨兵由XOR升级为AES-256-GCM加密。注意：本版机器码算法变更，所有已激活机器需重新激活（重新获取激活码）。",
   "release_date": "2026-11-30"
 }
