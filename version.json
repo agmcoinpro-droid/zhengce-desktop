@@ -1,9 +1,9 @@
 {
-  "version": "5.8.8",
-  "download_url": "https://github.com/agmcoinpro-droid/zhengce-desktop/releases/download/v5.8.8/update.zip",
+  "version": "5.8.11",
+  "download_url": "https://github.com/agmcoinpro-droid/zhengce-desktop/releases/download/v5.8.11/update.zip",
   "force_update": false,
   "min_version": "0.0.0",
-  "sha256": "7894e7fdc87a7432fadc860b13de66c5bca7f79703db8629da07430543eae47b",
-  "changelog": "证策智能体 v5.8.8：新增开发者版/客户版文案区分（客户版界面统一显示证策智能体，本地日志保留真实记录）；授权工具新增开发者版/客户版类型，老授权码自动按客户版处理；程序文件名统一为证策智能体.exe。从v5.8.6及更早版本升级需重新激活。",
-  "release_date": "2026-11-30"
+  "sha256": "16432781ef9f1c18832f420a711ea85285348836a241c38c16a067b6ebc8234f",
+  "changelog": "v5.8.11：修复周末休市判断（改按MT5服务器时间，修复周五晚提前6小时误判休市导致无法推理、及周一凌晨误判开盘）；经济数据禁交易窗口改为公布前后均锁定；市价单下单前重抓实时价防滑点。",
+  "release_date": "2026-12-05"
 }
