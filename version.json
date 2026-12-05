@@ -1,9 +1,9 @@
 {
-  "version": "5.8.12",
-  "download_url": "https://github.com/agmcoinpro-droid/zhengce-desktop/releases/download/v5.8.12/update.zip",
+  "version": "5.8.13",
+  "download_url": "https://github.com/agmcoinpro-droid/zhengce-desktop/releases/download/v5.8.13/update.zip",
   "force_update": false,
   "min_version": "0.0.0",
-  "sha256": "0e392080f261e594df8d92ef935b9547e7cc18f82546e240dc97b5630427c8f3",
-  "changelog": "v5.8.12 更新：1.AI算力达上限时中断本轮推理，不再反复重试、不再误下单；2.接入3个AI密钥自动轮换，解决并发被限；3.修复美债、原油数据源失效（改用ETF代理与腾讯数据源），基本面更实时；4.基本面AI失败时改用事件池已有数据兜底，打分不再整片归零；5.提示语去掉『额度已用尽』，统一显示『算力达到上限』。",
+  "sha256": "eafcee1f6283736885eac25e2abde589c71858e191e233962766cc43177c995a",
+  "changelog": "v5.8.13 更新：修复后台上报账户号带小数点尾巴的问题（账户号改为按编号上报，不再显示 900418599.0 这种带小数的格式）。",
   "release_date": "2026-12-05"
 }
