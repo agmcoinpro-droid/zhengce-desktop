@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "download_url": "https://github.com/agmcoinpro-droid/zhengce-desktop/releases/download/v1.0.0/update.zip",
+  "force_update": false,
+  "min_version": "0.0.0",
+  "sha256": "8eea3e4b314a8ec50359dac92a8f4c1143da59a940b54b0623377a556009124c",
+  "changelog": "证策智能体客户端 1.0.0 首发：瘦客户端架构（本地无算法，算法在服务器），连接真实MT5采集行情→发服务器决策引擎→展示结果，支持授权验证、自动上报后台、自动更新。",
+  "release_date": "2026-12-05"
+}
